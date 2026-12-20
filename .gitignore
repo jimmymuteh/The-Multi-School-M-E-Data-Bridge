@@ -1,0 +1,19 @@
+# Python bytecode & caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments & editor/OS noise
+.venv/
+venv/
+env/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Streamlit secrets & generated outputs
+.streamlit/secrets.toml
+data/output/
+
+# Optional: keep local image-stitching helper out of the repo
+merge_images.py
