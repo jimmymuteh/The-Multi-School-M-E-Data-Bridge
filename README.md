@@ -31,5 +31,5 @@ A lightweight, zero-subscription Python pipeline (`pandas` + `openpyxl`) paired 
 ![Before and After Error Log Quarantine](assets/before-after-error-log.png)
 
 ## 5. Sample Data & Live Demo
-- **Live Dashboard:** [Link to Streamlit App]
+- **Live Dashboard:** [- **Live Dashboard:** [Open Multi-School M&E Data Bridge](https://the-multi-school-m-e-data-bridge-dgwlc8cyzhjf5n5ejruppp.streamlit.app/)]
 - **Note on Privacy:** All sample datasets in `/data/raw_sample/` are 100% synthetic (anonymized mock data modeling realistic rural and urban school submissions).
